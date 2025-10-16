@@ -1,0 +1,17 @@
+"year","area","firespots","phenomenon","severity","severity_numerical"
+2004,27772,218637,El Nino,Weak,1
+2005,19014,213720,La Nina,Weak,1
+2006,14286,144422,El Nino,Weak,1
+2007,11651,186480,La Nina,Strong,3
+2008,12911,103453,La Nina,Weak,1
+2009,7464,81682,El Nino,Moderate,2
+2010,7000,134614,La Nina,Strong,3
+2011,6418,58186,La Nina,Moderate,2
+2012,4571,86719,,,0
+2013,5891,58688,,,0
+2014,5012,82554,El Nino,Weak,1
+2015,6207,106438,El Nino,Very Strong,4
+2016,7893,87761,La Nina,Weak,1
+2017,6947,107439,La Nina,Weak,1
+2018,7536,68345,El Nino,Weak,1
+2019,9762,88135,,,0
